@@ -13,3 +13,6 @@
 [submodule "dotnet/AppWebFerreteria"]
 	path = dotnet/AppWebFerreteria
 	url = https://github.com/IsraelMAS/AppWebFerreteria.git
+[submodule "analisis-datos/proyectos-analista-datos"]
+	path = analisis-datos/proyectos-analista-datos
+	url = https://github.com/IsraelMAS/proyectos-analista-datos.git
